@@ -1,16 +1,16 @@
 ## Обложка профиля:
-![т](https://github.com/Skript/knowledge-base/blob/master/design/1024_black.png)
+![т](https://github.com/Alisa-alt5/Design/blob/master/design/1024_black.png)
 
 
 ## Иконки для блока «Актуальное» - 
 
-![т](https://github.com/Skript/knowledge-base/blob/master/design/екунь.png)
+![т](https://github.com/Alisa-alt5/Design/blob/master/design/екунь.png)
 
-![т](https://github.com/Skript/knowledge-base/blob/master/design/конкурс.png)
+![т](https://github.com/Alisa-alt5/Design/blob/master/design/конкурс.png)
 
-![т](https://https://github.com/Skript/knowledge-base/blob/master/design/магазин.png)
+![т](https://https://github.com/Alisa-alt5/Design/blob/master/design/магазин.png)
 
-![т](https://github.com/Skript/knowledge-base/blob/master/design/поиск.png)
+![т](https://github.com/Alisa-alt5/Design/blob/master/design/поиск.png)
 
 ## Оформление публикаций осуществляется в Canva:
 
